@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Datasets
+datasets/
+data/
+
+# Simulation outputs
+results/
+results*/
+*.json
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Generated figures
+figures/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Shell scripts
+*.sh
+
+# Local environments and IDE files
+.env
+.env.*
+.idea/
+.vscode/
+
+# System files
+.DS_Store
